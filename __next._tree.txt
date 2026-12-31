@@ -2,4 +2,4 @@
 :HL["/_next/static/media/hanken-s.p.0m-nh_x1ks9s5.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/newsreader-s.p.3sf-a_vklrbty.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"Ouo4V8oh_lAcVatomlros","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"IdDISgvlCpVpwDppyI6r2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
